@@ -1,0 +1,1 @@
+# aml-kara-para-aklama-tespiti
